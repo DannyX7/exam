@@ -16,34 +16,77 @@ function ApiData() {
       });
   }, []);
 
+  const styles = {
+    container: {
+      minHeight: "100vh",
+      display: "flex",
+      justifyContent: "center",
+      alignItems: "center",
+      background: "linear-gradient(135deg, #4facfe, #00f2fe)",
+      fontFamily: "Arial, sans-serif"
+    },
+    card: {
+      background: "white",
+      padding: "40px",
+      borderRadius: "10px",
+      boxShadow: "0 10px 25px rgba(0,0,0,0.2)",
+      textAlign: "center",
+      width: "800px"
+    },
+    heading: {
+      marginBottom: "20px"
+    },
+    table: {
+      width: "100%",
+      borderCollapse: "collapse"
+    },
+    th: {
+      background: "#4facfe",
+      color: "white",
+      padding: "10px",
+      border: "1px solid #ddd"
+    },
+    td: {
+      padding: "10px",
+      border: "1px solid #ddd"
+    },
+    row: {
+      background: "#f9f9f9"
+    }
+  };
+
   return (
-    <div>
-      <h2>API Data</h2>
+    <div style={styles.container}>
+      <div style={styles.card}>
 
-      <table border="1" cellPadding="10" style={{ borderCollapse: "collapse" }}>
-        <thead>
-          <tr>
-            <th>ID</th>
-            <th>Name</th>
-            <th>Email</th>
-            <th>Username</th>
-            <th>City</th>
-          </tr>
-        </thead>
+        <h2 style={styles.heading}>API Data</h2>
 
-        <tbody>
-          {data.map((item) => (
-            <tr key={item.id}>
-              <td>{item.id}</td>
-              <td>{item.name}</td>
-              <td>{item.email}</td>
-              <td>{item.username}</td>
-              <td>{item.address.city}</td>
+        <table style={styles.table}>
+          <thead>
+            <tr>
+              <th style={styles.th}>ID</th>
+              <th style={styles.th}>Name</th>
+              <th style={styles.th}>Email</th>
+              <th style={styles.th}>Username</th>
+              <th style={styles.th}>City</th>
             </tr>
-          ))}
-        </tbody>
+          </thead>
 
-      </table>
+          <tbody>
+            {data.map((item) => (
+              <tr key={item.id} style={styles.row}>
+                <td style={styles.td}>{item.id}</td>
+                <td style={styles.td}>{item.name}</td>
+                <td style={styles.td}>{item.email}</td>
+                <td style={styles.td}>{item.username}</td>
+                <td style={styles.td}>{item.address.city}</td>
+              </tr>
+            ))}
+          </tbody>
+
+        </table>
+
+      </div>
     </div>
   );
 }
