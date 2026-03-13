@@ -1,18 +1,14 @@
-import React from "react";
+import React from 'react'
 
-function AdminLogout({ navigate }) {
+export default function AdminLogout({ navigate }) {
 
-  const handleLogout = () => {
-    sessionStorage.removeItem("adminLogin");
-    alert("Logged Out Successfully");
-    navigate("/admin-login");
-  };
-
-  return (
-    <button onClick={handleLogout}>
-      Logout
-    </button>
-  );
+const handleLogout = () => {
+sessionStorage.removeItem("adminLogin")
+alert("Logged Out Successfully")
+navigate("/admin-login")
 }
 
-export default AdminLogout;
+return ( <button onClick={handleLogout}>
+Logout </button>
+)
+}
