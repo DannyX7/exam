@@ -20,7 +20,7 @@ textDecoration: "none"
 return ( <nav style={styles.nav}>
 <h3 style={{color:"white"}}>Exam App</h3>
 
-```
+
   <div>
     <Link to="/" style={styles.link}>Home</Link>
     <Link to="/register" style={styles.link}>User Registration</Link>

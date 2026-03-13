@@ -70,7 +70,6 @@ cursor: "pointer"
 
 return ( <div style={styles.container}> <div style={styles.card}>
 
-```
     <h2 style={styles.heading}>User Registration</h2>
 
     <form onSubmit={handleSubmit}>

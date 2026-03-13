@@ -33,7 +33,7 @@ cursor: "pointer"
 return ( <nav style={styles.nav}>
 <h3 style={{color:"white"}}>Admin Panel</h3>
 
-```
+
   <div>
     <Link to="/admin-dashboard" style={styles.link}>
       Dashboard

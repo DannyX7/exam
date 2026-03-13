@@ -51,7 +51,6 @@ color: "#555"
 
 return ( <div style={styles.container}> <div style={styles.card}>
 
-```
     <h2 style={styles.heading}>Registered Users</h2>
 
     {users.length === 0 ? (

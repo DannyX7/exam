@@ -57,7 +57,7 @@ background: "#f9f9f9"
 
 return ( <div style={styles.container}> <div style={styles.card}>
 
-```
+
     <h2 style={styles.heading}>API Data</h2>
 
     <table style={styles.table}>
